@@ -1,0 +1,118 @@
+.scene {
+  display: inline-block;
+  padding: 20px;
+}
+
+/* =========================================
+   1. Зображення засобами position
+   ========================================= */
+.target-pos {
+  position: relative;
+  width: 220px;
+  height: 220px;
+}
+
+.target-pos .line-v {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 8px;
+  height: 200px;
+  background-color: #111111;
+  transform: translate(-50%, -50%);
+  z-index: 1;
+}
+
+.target-pos .line-h {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 200px;
+  height: 8px;
+  background-color: #111111;
+  transform: translate(-50%, -50%);
+  z-index: 1;
+}
+
+.target-pos .ring {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 120px;
+  height: 120px;
+  border: 24px solid #111111;
+  border-radius: 50%;
+  background-color: #ffffff;
+  transform: translate(-50%, -50%);
+  box-sizing: border-box;
+  z-index: 2;
+}
+
+.target-pos .center-dot {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background-color: #111111;
+  transform: translate(-50%, -50%);
+  z-index: 3;
+}
+
+/* =========================================
+   2. Зображення засобами transform
+   ========================================= */
+.target-tr {
+  position: relative;
+  width: 220px;
+  height: 220px;
+}
+
+.target-tr .tr-line-vert,
+.target-tr .tr-line-horiz,
+.target-tr .tr-ring,
+.target-tr .tr-center {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  margin: auto;
+}
+
+.target-tr .tr-line-vert {
+  width: 8px;
+  height: 200px;
+  background-color: #111111;
+  transform: translate(0, 0) scale(1);
+  z-index: 1;
+}
+
+.target-tr .tr-line-horiz {
+  width: 8px;
+  height: 200px;
+  background-color: #111111;
+  transform: rotate(90deg) scale(1);
+  z-index: 1;
+}
+
+.target-tr .tr-ring {
+  width: 120px;
+  height: 120px;
+  border: 24px solid #111111;
+  border-radius: 50%;
+  background-color: #ffffff;
+  box-sizing: border-box;
+  transform: translate(0, 0) scale(1);
+  z-index: 2;
+}
+
+.target-tr .tr-center {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background-color: #111111;
+  transform: scale(1) translate(0, 0);
+  z-index: 3;
+}

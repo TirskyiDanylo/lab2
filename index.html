@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Лабораторна робота №2 — Варіант 4</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 24px;
+    }
+
+    table.info-table {
+      width: 100%;
+      max-width: 760px;
+      border-collapse: collapse;
+      margin-bottom: 36px;
+    }
+
+    table.info-table td {
+      border: 2px solid #222222;
+      padding: 12px 14px;
+      text-align: center;
+      font-weight: bold;
+      transition: background-color 0.25s ease, color 0.25s ease;
+    }
+
+    /* 1-й рядок: фон #048f8f, контрастний світлий текст */
+    tr.row-1 {
+      background-color: #048f8f;
+      color: #ffffff;
+    }
+
+    /* 2-й рядок: фон #f5f504, контрастний темний текст */
+    tr.row-2 {
+      background-color: #f5f504;
+      color: #111111;
+    }
+
+    /* Зміна на протилежні при наведенні курсора */
+    tr.row-1:hover {
+      background-color: #f5f504;
+      color: #111111;
+    }
+
+    tr.row-2:hover {
+      background-color: #048f8f;
+      color: #ffffff;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Завдання 1: Таблиця -->
+  <table class="info-table">
+    <tr class="row-1">
+      <td>Тірський</td>
+      <td>Данило</td>
+      <td>Олександрович</td>
+    </tr>
+    <tr class="row-2">
+      <td>Група: ІО-45</td>
+      <td>Лабораторна робота №2</td>
+      <td>Варіант: 4</td>
+    </tr>
+  </table>
+
+  <!-- Завдання 2: Два зображення (Варіант 4) -->
+  <h2>Варіант 4 — Зображення 1 (position)</h2>
+  <div class="scene">
+    <div class="target-pos">
+      <span class="line-v"></span>
+      <span class="line-h"></span>
+      <span class="ring"></span>
+      <span class="center-dot"></span>
+    </div>
+  </div>
+
+  <h2>Варіант 4 — Зображення 2 (transform)</h2>
+  <div class="scene">
+    <div class="target-tr">
+      <span class="tr-line-vert"></span>
+      <span class="tr-line-horiz"></span>
+      <span class="tr-ring"></span>
+      <span class="tr-center"></span>
+    </div>
+  </div>
+
+</body>
+</html>
