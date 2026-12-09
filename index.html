@@ -21,6 +21,7 @@
     table.info-table td {
       border: 2px solid #222222;
       padding: 12px 14px;
+      height: 22px;
       text-align: center;
       font-weight: bold;
       transition: background-color 0.25s ease, color 0.25s ease;
@@ -44,6 +45,15 @@
       color: #111111;
     }
 
+    td.small {
+      width: 60px;
+    }
+
+    /* 3-й рядок за схемою варіанта — без заливки */
+    tr.row-3 {
+      background-color: #ffffff;
+    }
+
     tr.row-2:hover {
       background-color: #048f8f;
       color: #ffffff;
@@ -54,17 +64,22 @@
 
   <h1 class="page-title">Лабораторна робота №2 — Тірський Данило, ІО-45</h1>
 
-  <!-- Завдання 1: Таблиця -->
+  <!-- Завдання 1: Таблиця за схемою варіанта 4 (об'єднані комірки colspan/rowspan) -->
   <table class="info-table">
     <tr class="row-1">
-      <td>Тірський</td>
+      <td class="small"></td>
+      <td class="small"></td>
+      <td rowspan="2">Тірський</td>
       <td>Данило</td>
-      <td>Станіславович</td>
+      <td rowspan="2">Станіславович</td>
     </tr>
     <tr class="row-2">
-      <td>Група: ІО-45</td>
-      <td>Лабораторна робота №2</td>
-      <td>Варіант: 4</td>
+      <td colspan="2">ІО-45</td>
+      <td>ЛР-2 Варіант 4</td>
+    </tr>
+    <tr class="row-3">
+      <td colspan="2"></td>
+      <td colspan="3"></td>
     </tr>
   </table>
 
